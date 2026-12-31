@@ -118,21 +118,29 @@ export default function TeamPage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {alumni.map((m) => (
               <div key={m.name} className="rounded-2xl border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 shadow-md transition hover:shadow-xl">
-                {m.image && (
-                  <div className="mb-4 flex justify-center">
-                    <div className="w-32 h-32 relative">
+                <div className="mb-4 flex justify-center">
+                  <div className="w-32 h-32 relative">
+                    {m.image ? (
                       <Image
                         src={m.image}
                         alt={m.name}
                         fill
+                        sizes="128px"
                         className="rounded-xl object-cover"
                       />
-                    </div>
+                    ) : (
+                      <div
+                        className="flex h-full w-full items-center justify-center rounded-xl bg-secondary/10 text-3xl font-semibold text-secondary"
+                        aria-hidden="true"
+                      >
+                        {initials(m.name)}
+                      </div>
+                    )}
                   </div>
-                )}
+                </div>
                 <h3 className="text-lg font-semibold text-secondary">{m.name}</h3>
                 <div className="mt-1 text-sm text-muted">{m.role}</div>
                 {m.bio ? <p className="mt-3 text-sm text-muted">{m.bio}</p> : null}
