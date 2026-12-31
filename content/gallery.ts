@@ -167,15 +167,3 @@ export const categories = [
   { value: 'events', label: 'Events & People' },
   { value: 'lab', label: 'Lab & Campus' },
 ] as const;
-
-// Flat list used by the previous gallery page; removed once the new page is in place.
-export const galleryItems = galleryEvents.flatMap((event) =>
-  event.photos.map((photo) => ({
-    id: photo.image,
-    title: event.title,
-    description: photo.caption,
-    image: photo.image,
-    category: event.category,
-    date: event.date,
-  })),
-);
