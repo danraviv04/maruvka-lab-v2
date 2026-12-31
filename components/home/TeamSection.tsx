@@ -14,7 +14,7 @@ export default function TeamSection() {
           kicker="People"
           title="The team."
           deepHref="/team"
-          deepLabel="Full team"
+          deepLabel="Full team & alumni"
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
