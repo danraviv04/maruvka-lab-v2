@@ -1,40 +1,100 @@
 [
   {
-    "title": "New Nature Methods paper on ctDNA detection",
-    "date": "2026-02-01",
+    "title": "Lynch syndrome vaccine study covered by Channel 14",
+    "date": "2026-12-30",
+    "category": "Announcement",
+    "description": "Israel's Channel 14 reported on our work with Prof. Steven Lipkin of Cornell University toward a vaccine that could prevent colorectal cancer in people with Lynch syndrome (article in Hebrew).",
+    "link": {
+      "label": "Read the article",
+      "href": "https://www.c14.co.il/article/2004226"
+    }
+  },
+  {
+    "title": "ACIR features our Lynch syndrome study",
+    "date": "2026-12-23",
+    "category": "Announcement",
+    "description": "Accelerating Cancer Immunotherapy Research (ACIR) highlighted our Cell Reports Medicine paper and interviewed Dr. Yosi Maruvka for its \"Meet the Researcher\" section.",
+    "link": {
+      "label": "Read the feature",
+      "href": "https://acir.org/weekly-digests/2026/december/shared-frameshift-peptides-in-sporadic-and-hereditary-mmrd-colorectal-cancers-open-the-door-to-preventative-vaccines"
+    }
+  },
+  {
+    "title": "New paper in Cell Reports Medicine",
+    "date": "2026-12-17",
     "category": "Publication",
-    "description": "Our latest work on statistical frameworks for ultra-low allele fraction detection in cell-free DNA has been published in Nature Methods. The paper introduces novel probabilistic models for maintaining calibrated false-positive rates.",
+    "description": "\"Genomic and immunogenetic profiling of MMRd colorectal cancer: Implications for vaccine-based therapies\", led by Dr. Hagay Ladany with Prof. Steven Lipkin (Cornell), looks for tumor targets shared between patients that could be used in a vaccine to prevent cancer in Lynch syndrome carriers.",
     "link": {
       "label": "Read paper",
-      "href": "/publications"
+      "href": "https://doi.org/10.1016/j.xcrm.2026.103228"
     }
   },
   {
-    "title": "Lab awarded ISF grant for cancer evolution research",
-    "date": "2026-01-15",
-    "category": "Funding",
-    "description": "We are excited to announce that our lab has been awarded a 4-year Israel Science Foundation grant to study tumor evolutionary dynamics in longitudinal patient samples."
-  },
-  {
-    "title": "Dr. Maruvka invited speaker at AACR Annual Meeting",
-    "date": "2025-12-10",
-    "category": "Presentation",
-    "description": "Dr. Yosef Maruvka will present our latest research on mutational signatures at the AACR Annual Meeting 2026 in San Diego.",
+    "title": "New paper in JCO Precision Oncology",
+    "date": "2026-11-02",
+    "category": "Publication",
+    "description": "Together with the International Replication Repair Deficiency Consortium, we assessed how the 2022 diagnostic criteria for constitutional mismatch repair deficiency (CMMRD), a rare childhood cancer predisposition syndrome, perform in patients.",
     "link": {
-      "label": "Conference details",
-      "href": "https://www.aacr.org/meeting/aacr-annual-meeting-2026/"
+      "label": "Read paper",
+      "href": "https://doi.org/10.1200/po-26-00979"
     }
   },
   {
-    "title": "Welcome new PhD students!",
-    "date": "2025-10-01",
+    "title": "Alon Ravid completes his MSc",
+    "date": "2026-10-22",
     "category": "Announcement",
-    "description": "We are thrilled to welcome two new PhD students to the lab this fall. They will be working on liquid biopsy modeling and tumor evolution."
+    "description": "Congratulations to Alon Ravid on completing his MSc in Applied Mathematics at the Technion."
   },
   {
-    "title": "Lab receives Best Paper Award at RECOMB 2025",
-    "date": "2025-05-20",
-    "category": "Award",
-    "description": "Our paper on \"Bayesian inference for tumor phylogenies from single-cell sequencing\" received the Best Paper Award at RECOMB 2025."
+    "title": "Roy Gurwicz joins the lab",
+    "date": "2026-09-25",
+    "category": "Announcement",
+    "description": "We are happy to welcome Roy Gurwicz to the lab as a PhD student."
+  },
+  {
+    "title": "Childhood leukemia study covered by Walla",
+    "date": "2026-08-13",
+    "category": "Announcement",
+    "description": "Walla reported on DAISY-MRD, a method we developed with Schneider Children's Medical Center to find traces of leukemia that remain after treatment and may signal a relapse (article in Hebrew).",
+    "link": {
+      "label": "Read the article",
+      "href": "https://www.walla.co.il/healthy/health-news/3860444"
+    }
+  },
+  {
+    "title": "New preprint on microsatellite instability classification",
+    "date": "2026-08-04",
+    "category": "Publication",
+    "description": "Our preprint \"Accurate Microsatellite Instability Classification Using Ultima Genomics Platform Across Multiple Tumor Types\" is now available on Research Square.",
+    "link": {
+      "label": "Read preprint",
+      "href": "https://doi.org/10.21203/rs.3.rs-10292434/v1"
+    }
+  },
+  {
+    "title": "New paper in HemaSphere: DAISY-MRD",
+    "date": "2026-08-03",
+    "category": "Publication",
+    "description": "\"Passenger variants as pan-clonal markers of pediatric AML: Implications for molecular MRD\", led by Dr. Ruth Shiloh and Dana Dayan with Prof. Shai Izraeli, introduces DAISY-MRD, a whole-genome sequencing method for tracking leukemia in children without a custom test for each patient.",
+    "link": {
+      "label": "Read paper",
+      "href": "https://doi.org/10.1002/hem3.70424"
+    }
+  },
+  {
+    "title": "New paper in Scientific Reports",
+    "date": "2026-08-03",
+    "category": "Publication",
+    "description": "\"Comprehensive characterization of DNA polymerases driver variants using large genomic dataset\", led by Dana Dayan during her MSc in the lab, has been published in Scientific Reports.",
+    "link": {
+      "label": "Read paper",
+      "href": "https://doi.org/10.1038/s41598-026-62150-w"
+    }
+  },
+  {
+    "title": "The lab at ISMB 2026 in Washington, DC",
+    "date": "2026-07-16",
+    "category": "Presentation",
+    "description": "Dr. Yosi Maruvka presented the lab's work in the Evolution and Comparative Genomics (EvolCompGen) track at ISMB 2026, held July 12-16 in Washington, DC."
   }
 ]
