@@ -46,6 +46,7 @@ export const team: TeamMember[] = [
   {
     name: "Roy Gurwicz",
     role: "PhD Student",
+    image: '/team/roy_gurwicz.webp',
   },
   {
     name: "Avraham Kahan",
@@ -56,6 +57,7 @@ export const team: TeamMember[] = [
   {
     name: "Dan Raviv",
     role: "M.Sc. Student",
+    image: '/team/dan_raviv.webp',
   },
   {
     name: "Eden Mor",
@@ -64,26 +66,32 @@ export const team: TeamMember[] = [
   {
     name: "Dan Scharf",
     role: "Undergraduate Student",
+    image: '/team/dan_scharf.webp',
   },
   {
     name: "Shahar Savir",
     role: "Undergraduate Student",
+    image: '/team/shahar_savir.webp',
   },
   {
     name: "Shahar Cohen",
     role: "Project Student",
+    image: '/team/shahar_cohen.webp',
   },
   {
     name: "Omer Cohen",
     role: "Project Student",
+    image: '/team/omer_cohen.webp',
   },
   {
     name: "Or Harnic",
     role: "Project Student",
+    image: '/team/or_harnic.webp',
   },
   {
     name: "Guy Gavriel",
     role: "Project Student",
+    image: '/team/guy_gavriel.webp',
   },
 ];
 
@@ -107,6 +115,7 @@ export const alumni: TeamMember[] = [
   {
     name: "Alon Ravid",
     role: "Former M.Sc. Student",
+    image: '/team/alon_ravid.webp',
   },
   {
     name: "Dana Dayan",
