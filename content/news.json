@@ -1,15 +1,5 @@
 [
   {
-    "title": "Lynch syndrome vaccine study covered by Channel 14",
-    "date": "2026-12-30",
-    "category": "Announcement",
-    "description": "Israel's Channel 14 reported on our work with Prof. Steven Lipkin of Cornell University toward a vaccine that could prevent colorectal cancer in people with Lynch syndrome (article in Hebrew).",
-    "link": {
-      "label": "Read the article",
-      "href": "https://www.c14.co.il/article/2004226"
-    }
-  },
-  {
     "title": "ACIR features our Lynch syndrome study",
     "date": "2026-12-23",
     "category": "Announcement",
@@ -44,12 +34,6 @@
     "date": "2026-10-22",
     "category": "Announcement",
     "description": "Congratulations to Alon Ravid on completing his MSc in Applied Mathematics at the Technion."
-  },
-  {
-    "title": "Roy Gurwicz joins the lab",
-    "date": "2026-09-25",
-    "category": "Announcement",
-    "description": "We are happy to welcome Roy Gurwicz to the lab as a PhD student."
   },
   {
     "title": "Childhood leukemia study covered by Walla",
@@ -96,5 +80,11 @@
     "date": "2026-07-16",
     "category": "Presentation",
     "description": "Dr. Yosi Maruvka presented the lab's work in the Evolution and Comparative Genomics (EvolCompGen) track at ISMB 2026, held July 12-16 in Washington, DC."
+  },
+  {
+    "title": "Roy Gurwicz joins the lab",
+    "date": "2026-05-01",
+    "category": "Announcement",
+    "description": "We are happy to welcome Roy Gurwicz to the lab as a PhD student."
   }
 ]
