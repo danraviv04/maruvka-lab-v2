@@ -62,10 +62,6 @@ export const team: TeamMember[] = [
     role: "M.Sc. Student",
   },
   {
-    name: "Alon Ravid",
-    role: "M.Sc. Graduate",
-  },
-  {
     name: "Dan Scharf",
     role: "Undergraduate Student",
   },
@@ -89,6 +85,14 @@ export const team: TeamMember[] = [
     name: "Guy Gavriel",
     role: "Project Student",
   },
+];
+
+// The Alumni section on /team stays hidden while this list is empty.
+export const alumni: TeamMember[] = [
+  {
+    name: "Alon Ravid",
+    role: "M.Sc. Graduate",
+  },
   {
     name: "Noa Giladi",
     role: "Project Student",
@@ -98,6 +102,3 @@ export const team: TeamMember[] = [
     role: "Student Assistant",
   },
 ];
-
-// The Alumni section on /team stays hidden while this list is empty.
-export const alumni: TeamMember[] = [];
