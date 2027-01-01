@@ -163,7 +163,7 @@ export const alumni: TeamMember[] = [
   },
   {
     name: "Or Shalom",
-    role: "Former Student Assistant",
+    role: "Former Research Assistant",
   },
   {
     name: "Betzalel Evans",
