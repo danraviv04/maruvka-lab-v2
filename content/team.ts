@@ -70,27 +70,27 @@ export const team: TeamMember[] = [
   },
   {
     name: "Shahar Savir",
-    role: "Undergraduate Student",
+    role: "Undergraduate Researcher",
     image: '/team/shahar_savir.webp',
   },
   {
     name: "Shahar Cohen",
-    role: "Project Student",
+    role: "Undergraduate Researcher",
     image: '/team/shahar_cohen.webp',
   },
   {
     name: "Omer Cohen",
-    role: "Project Student",
+    role: "Undergraduate Researcher",
     image: '/team/omer_cohen.webp',
   },
   {
     name: "Or Harnic",
-    role: "Project Student",
+    role: "Undergraduate Researcher",
     image: '/team/or_harnic.webp',
   },
   {
     name: "Guy Gavriel",
-    role: "Project Student",
+    role: "Undergraduate Researcher",
     image: '/team/guy_gavriel.webp',
   },
 ];
@@ -154,12 +154,12 @@ export const alumni: TeamMember[] = [
   },
   {
     name: "Shahar Sukeri",
-    role: "Former Project Student",
+    role: "Former Undergraduate Researcher",
     image: '/team/shahar_sukeri.webp',
   },
   {
     name: "Noa Giladi",
-    role: "Former Project Student",
+    role: "Former Undergraduate Researcher",
   },
   {
     name: "Or Shalom",
