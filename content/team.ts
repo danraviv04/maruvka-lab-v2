@@ -65,7 +65,7 @@ export const team: TeamMember[] = [
   },
   {
     name: "Dan Scharf",
-    role: "Undergraduate Student",
+    role: "M.Sc. Student",
     image: '/team/dan_scharf.webp',
   },
   {
