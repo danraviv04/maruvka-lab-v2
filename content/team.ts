@@ -26,8 +26,7 @@ export const team: TeamMember[] = [
   {
     name: "Shai Naparstek, PhD",
     role: "Lab Manager",
-    bio: "I did postdoctoral research at Yale and at the Technion's Faculty of Medicine, and I have managed this lab since 2021. I plan the experimental work and guide the students who work at the bench. I have a passion for science and for helping young researchers take their first steps in it.",
-    research: "My work connects the computational and experimental sides of the lab. I use experiments in cells to study how mutations arise and accumulate, and to examine ideas that come out of our data analysis.",
+    bio: "Dr. Shai Naparstek is a Research Scientist and Lab Manager in our group. She received her PhD in Biology for her research on dolichol biosynthesis in halophilic archaea, and went on to postdoctoral research in the United States. Her current research focuses on DNA repair mechanisms and the effects of their perturbation in human cells, using genome editing, cell culture models, and molecular and cellular biology methods. This work complements the group's computational research on cancer evolution, early detection, and prevention, and helps us examine how genetic changes may contribute to cancer development. Shai planned and set up the experimental laboratory and manages its day-to-day operation. She leads the experimental work and takes real pleasure in guiding team members and seeing them develop as researchers.\n\nOutside the lab, Shai is a mother of two, which keeps her troubleshooting skills sharp. She loves cooking, good food, and music, preferably from well before her time. Weekends are for her children, whether that means a small nature trip or a cozy day at home.",
     image: '/team/shai_naparstek.webp',
   },
   {
