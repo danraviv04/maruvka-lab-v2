@@ -5,7 +5,7 @@ export const site = {
   description:
     'We develop mathematical and statistical methods to understand tumor evolution, improve early detection, and design better interventions.',
   location: 'Technion, Haifa, Israel',
-  email: 'maruvka.lab@technion.ac.il',
+  email: 'yosi.maruvka@technion.ac.il',
   phone: '077-8871902',
   socials: {
     github: 'https://github.com/maruvka-lab',
