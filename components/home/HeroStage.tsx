@@ -124,8 +124,6 @@ export default function HeroStage() {
 
         <p className="mt-16 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
           {site.location}
-          <br />
-          {site.affiliations.join(' · ')}
         </p>
       </div>
     </section>
