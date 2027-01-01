@@ -82,7 +82,7 @@ export default function TeamPage() {
                   </div>
                   <h3 className="text-lg font-semibold text-secondary">{m.name}</h3>
                   <div className="mt-1 text-sm text-muted">{m.role}</div>
-                  {m.bio ? <p className="mt-3 text-sm text-muted">{m.bio}</p> : null}
+                  {m.bio ? <p className="mt-3 whitespace-pre-line text-sm text-muted">{m.bio}</p> : null}
                   {m.research ? (
                     <p className="mt-3 text-sm text-muted">
                       <span className="font-semibold text-secondary">Research:</span> {m.research}
