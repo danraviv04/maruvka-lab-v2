@@ -6,7 +6,7 @@ export default function SiteFooter() {
   return (
     <footer className="mt-24 border-t border-emerald-200/70 dark:border-slate-700 bg-white dark:bg-slate-900">
       <Container>
-        <div className="grid gap-10 py-12 md:grid-cols-3">
+        <div className="grid gap-10 py-12 md:grid-cols-2">
           <div>
             <div className="text-lg font-semibold text-secondary">{site.name}</div>
             <div className="mt-2 text-sm text-muted">
@@ -36,20 +36,6 @@ export default function SiteFooter() {
               <Link className="text-muted hover:text-secondary hover:underline transition" href="/collaborators">
                 Collaborators
               </Link>
-            </div>
-          </div>
-
-          <div>
-            <div className="text-sm font-semibold text-secondary">Affiliations</div>
-            <div className="mt-3 flex flex-wrap gap-2">
-              {site.affiliations.map((a) => (
-                <span
-                  key={a}
-                  className="rounded-full bg-slate-100 dark:bg-slate-800 px-3 py-1 text-xs font-medium text-muted"
-                >
-                  {a}
-                </span>
-              ))}
             </div>
           </div>
         </div>
